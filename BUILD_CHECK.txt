@@ -1,0 +1,28 @@
+Build and startup check completed.
+
+Commands verified:
+- npm install
+- npm run build
+- vite preview --host 127.0.0.1 --port 4173 --configLoader runner
+- Browser interaction check:
+  - Opened the local preview.
+  - Confirmed the mode selection modal appears.
+  - Selected a quiz mode.
+  - Clicked a map pin.
+  - Clicked a choice.
+  - Confirmed the answer counter changed to 1 / 8.
+  - Confirmed the answer slot updated with the selected facility name.
+  - Confirmed choice buttons do not show area names.
+
+Result:
+- Build succeeded.
+- Local preview responded with HTTP 200.
+- Pin and choice selection worked.
+- 万博マップクイズ参考画面に寄せた panel layout, answer slots, category tabs, and mode modal are present.
+- The map is now a self-made detailed schematic with paths, water, buildings, area blocks, and numbered pins.
+- Sample data increased to 60 spots: 30 for Tokyo Disneyland and 30 for Tokyo DisneySea.
+- Latest map style changed closer to the reference: white schematic base, thin building outlines, pale waterways, and small red numbered targets.
+- Area names are not shown inside choice buttons.
+
+Note:
+- The build and preview scripts use Vite's runner config loader to avoid config bundling issues on restricted Windows folders.
